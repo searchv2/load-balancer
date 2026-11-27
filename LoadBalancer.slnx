@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LoadBalancer.csproj" />
+  <Project Path="tests/LoadBalancer.Tests/LoadBalancer.Tests.csproj" />
+</Solution>
